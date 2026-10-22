@@ -132,6 +132,32 @@ ComfyUI\models\loras\
 
 [下载](https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/loras)
 
+### 6. 360° Orbit LoRA（单图 360° 环绕视频）
+
+**用于 Orbit 环绕视频工作流；与上面的 Turbo LoRA 是不同用途的 LoRA。** 使用 Orbit 工作流时，按工作流要求加载此 LoRA，不要默认与 Turbo LoRA 叠加。
+
+文件：
+
+```
+minimax_h3_flf2v_lora_v1.safetensors
+```
+
+目录：
+
+```
+ComfyUI\\models\\loras\\
+```
+
+下载地址（Hugging Face 文件直链）：
+
+<https://huggingface.co/pablodawson/MiniMax-H3-360-Orbit-LoRA/resolve/main/minimax_h3_flf2v_lora_v1.safetensors>
+
+项目主页：
+
+<https://huggingface.co/pablodawson/MiniMax-H3-360-Orbit-LoRA>
+
+下载后放入 `ComfyUI\\models\\loras\\`，如果 ComfyUI 已经启动，请刷新模型列表或重启 ComfyUI。Orbit 工作流可使用单张图片，并将同一张图连接到首帧和尾帧输入；当前 6 步属于实验性低步数设置，若环绕不完整可提高步数测试。
+
 ## 五、安装 MiniMax H3 Image Studio
 
 启动 ComfyUI 便携版，然后开**第二个 CMD**，执行：
@@ -167,7 +193,8 @@ models
 │  └─ qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors
 │
 ├─ loras
-│  └─ minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors
+│  ├─ minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors
+│  └─ minimax_h3_flf2v_lora_v1.safetensors  （360° Orbit LoRA，可选）
 │
 └─ vae
    ├─ minimax_h3_video_vae_fp16.safetensors
